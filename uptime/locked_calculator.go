@@ -7,7 +7,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 )
 
 // LockedCalculator is a wrapper for a Calculator that ensures thread-safety

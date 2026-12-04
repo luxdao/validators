@@ -7,12 +7,12 @@ import (
 	"context"
 	"testing"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 	"github.com/stretchr/testify/require"
 	"go.uber.org/mock/gomock"
 
-	validators "github.com/luxfi/validators"
-	"github.com/luxfi/validators/validatorsmock"
+	validators "lux.network/validators"
+	"lux.network/validators/validatorsmock"
 )
 
 func TestWarpValidatorTypes(t *testing.T) {

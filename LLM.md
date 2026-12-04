@@ -1,7 +1,7 @@
 # Hanzo Validators
 
 ## Overview
-Go module: github.com/luxfi/validators
+Go module: lux.network/validators
 
 ## Tech Stack
 - **Language**: Go

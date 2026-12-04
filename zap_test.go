@@ -8,7 +8,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 )
 
 // A validator answer carries two ids — a NodeID is [20]byte and a TxID is

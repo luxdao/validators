@@ -6,7 +6,7 @@ package uptime
 import (
 	"time"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 )
 
 // State tracks validator uptime

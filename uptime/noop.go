@@ -4,7 +4,7 @@ package uptime
 import (
 	"time"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 )
 
 // Calculator calculates uptime

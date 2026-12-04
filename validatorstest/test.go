@@ -3,8 +3,8 @@ package validatorstest
 import (
 	"context"
 
-	"github.com/luxfi/ids"
-	validators "github.com/luxfi/validators"
+	"lux.network/ids"
+	validators "lux.network/validators"
 )
 
 // State is an alias for TestState for backward compatibility

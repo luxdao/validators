@@ -7,9 +7,9 @@ import (
 	"math"
 	"testing"
 
-	"github.com/luxfi/crypto/bls"
-	"github.com/luxfi/ids"
-	mathset "github.com/luxfi/math/set"
+	"lux.network/crypto/bls"
+	"lux.network/ids"
+	mathset "lux.network/math/set"
 	"github.com/stretchr/testify/require"
 )
 

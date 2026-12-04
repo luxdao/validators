@@ -8,8 +8,8 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/luxfi/ids"
-	validators "github.com/luxfi/validators"
+	"lux.network/ids"
+	validators "lux.network/validators"
 	"github.com/stretchr/testify/require"
 )
 

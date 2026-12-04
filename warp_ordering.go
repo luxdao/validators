@@ -10,10 +10,10 @@ import (
 	"maps"
 	"slices"
 
-	"github.com/luxfi/crypto/bls"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/math"
-	"github.com/luxfi/math/set"
+	"lux.network/crypto/bls"
+	"lux.network/ids"
+	"lux.network/math"
+	"lux.network/math/set"
 )
 
 // Sortable is a type that can be compared to another element of the same type.

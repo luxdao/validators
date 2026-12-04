@@ -9,7 +9,7 @@ import (
 	"encoding/binary"
 	"slices"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 )
 
 // SetRoot is the commitment to a weighted validator set: a SHA-256 over the

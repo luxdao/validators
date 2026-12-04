@@ -4,7 +4,7 @@ package uptimemock
 import (
 	"time"
 
-	"github.com/luxfi/consensus/core/types"
+	"lux.network/consensus/core/types"
 )
 
 // MockUptimeTracker provides a mock implementation for uptime tracking
